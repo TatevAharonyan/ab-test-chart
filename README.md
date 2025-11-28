@@ -6,7 +6,7 @@ Interactive line chart for visualizing A/B test statistics with conversion rate 
 
 ## 🚀 Live Demo
 
-[View on GitHub Pages](https://yourusername.github.io/ab-test-chart)
+[View on GitHub Pages](https://TatevAharonyan.github.io/ab-test-chart)
 
 ## 📊 Project Overview
 
