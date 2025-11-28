@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ab-test-chart/static/css/main.5fb1cd8f.css",
+    "main.js": "/ab-test-chart/static/js/main.da3accfe.js",
+    "index.html": "/ab-test-chart/index.html",
+    "main.5fb1cd8f.css.map": "/ab-test-chart/static/css/main.5fb1cd8f.css.map",
+    "main.da3accfe.js.map": "/ab-test-chart/static/js/main.da3accfe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5fb1cd8f.css",
+    "static/js/main.da3accfe.js"
+  ]
+}
