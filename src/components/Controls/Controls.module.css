@@ -1,0 +1,95 @@
+.controls {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.controls.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+.controlGroup {
+  flex: 1;
+  min-width: 200px;
+}
+
+.controlGroup h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.variationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.checkboxLabel input {
+  cursor: pointer;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 5px;
+}
+
+.buttonGroup button {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.buttonGroup button.active {
+  background: #8884d8;
+  color: white;
+  border-color: #8884d8;
+}
+
+.controls.dark .buttonGroup button {
+  background: #2d2d2d;
+  border-color: #444;
+  color: white;
+}
+
+.controls.dark .buttonGroup button.active {
+  background: #8884d8;
+}
+
+.controlGroup button {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.controls.dark .controlGroup button {
+  background: #2d2d2d;
+  border-color: #444;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
