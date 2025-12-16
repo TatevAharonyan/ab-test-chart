@@ -1,6 +1,3 @@
-/** @format */
-
-// App.tsx
 import React, { useState, useMemo, useRef, useEffect } from "react";
 import "./styles/App.css";
 import ChartComponent from "./components/Chart/Chart";
